@@ -36,5 +36,18 @@ The query we used was: `site:www.cabotcheese.coop filetype:pdf`
 ![](https://i.imgur.com/HqxksPD.png)
 ![](https://i.imgur.com/OSvEVoB.png)
 
+## DNSrecon:
+We were also able to get a bit more information with DNSrecon:  
+![](https://i.imgur.com/NFQGBps.png)
+
+## Netcraft:
+The tool Netcraft gave us some more information about the type of server that was hosted at that IP address as well as some more data about the site:  
+
+![](https://i.imgur.com/sE3z3ci.png)
+![](https://i.imgur.com/R2ydZu1.png)
 
 
+
+## Conclusion
+
+It was quite amazing what we were able to find in a measly 30 min by only looking at public sources and using google.  
