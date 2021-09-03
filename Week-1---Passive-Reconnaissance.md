@@ -17,7 +17,7 @@ We also got more information from a whois lookup:
 
 
 ## Shodan:
-Shodan is a powerful tool that we can use to get more information on this IP address. We were able to find out a bunch of stuff, like what ports were open, running web services, who was hosting the server and some more dns records:  
+[Shodan](https://www.shodan.io/) is a powerful tool that we can use to get more information on this IP address. We were able to find out a bunch of stuff, like what ports were open, running web services, who was hosting the server and some more dns records:  
 
 ![](https://i.imgur.com/b778r88.png)
 ![](https://i.imgur.com/5okgiM7.png)
