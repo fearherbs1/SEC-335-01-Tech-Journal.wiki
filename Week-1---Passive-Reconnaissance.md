@@ -24,3 +24,17 @@ We also got more information from a whois lookup:
 ![](https://i.imgur.com/HHylZPQ.png)
 ![](https://i.imgur.com/1FBC8SH.png)
 
+## Google Dorking / Google Hacking:
+Next, we used advanced search queries to see what else we could see was hosted on the website.  
+We found quite some interesting PDFs, including some that were supposed to be confidential, and some with some names that could possibly be targeted for a hack. Even whole detailed maps of some of the farms with ecological data:
+
+The query we used was: `site:www.cabotcheese.coop filetype:pdf`  
+
+![](https://i.imgur.com/qQXy5RY.png)
+![](https://i.imgur.com/7MfJAwc.png)
+![](https://i.imgur.com/Ko5lPz5.png)
+![](https://i.imgur.com/HqxksPD.png)
+![](https://i.imgur.com/OSvEVoB.png)
+
+
+
