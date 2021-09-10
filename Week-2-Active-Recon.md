@@ -13,3 +13,8 @@ for ip in $(seq 2 50); do
 done 
 
 ```
+## Script 2 fping Sweep Script:  
+```
+fping -a -q -g 10.0.5.1 10.0.5.254 > sweep.txt
+
+```
