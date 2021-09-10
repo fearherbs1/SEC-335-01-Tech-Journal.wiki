@@ -7,7 +7,15 @@ Nmap also uses different methods depending on if it has sudo privileges or not, 
 
 When it comes to active recon, planning your movements carefully is key, because if you are too noisy or make a mistake you can be caught. 
 
-# Scripts used for Lab:
+
+# Lab 2.2:
+Windows disable power save mode:  
+![](https://i.imgur.com/HWzlvVk.png)
+
+
+
+
+# Scripts used for Lab 2.1:
 
 ## Script 1: Basic Ping Sweep:
 ```bash
