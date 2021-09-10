@@ -5,7 +5,7 @@ While the Nmap scan has the most potential to produce useable and informative da
 Also, it is important to think of the commands before you send them, as some are much noisier than others. One good example of this is the speed setting for nmap. using a speed that is too fast may cause you to become detected or even take a host down.
 Nmap also uses different methods depending on if it has sudo privileges or not, so that is important to note.
 
-
+When it comes to active recon, planning your movements carefully is key, because if you are too noisy or make a mistake you can be caught. 
 
 # Scripts used for Lab:
 
