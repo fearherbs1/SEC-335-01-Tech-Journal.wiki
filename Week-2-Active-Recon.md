@@ -2,7 +2,8 @@
 
 While the Nmap scan has the most potential to produce useable and informative data on a network, there may be many cases where it will not be available to use, this is where creating your own tools from the built-in operating system tools is useful. 
 
-Also it is important to think of the commands before you send them, as some are much more noisy than others.
+Also, it is important to think of the commands before you send them, as some are much noisier than others. One good example of this is the speed setting for nmap. using a speed that is too fast may cause you to become detected or even take a host down.
+Nmap also uses different methods depending on if it has sudo privileges or not, so that is important to note.
 
 
 
