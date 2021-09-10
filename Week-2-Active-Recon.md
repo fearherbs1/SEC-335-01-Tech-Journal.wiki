@@ -11,10 +11,13 @@ for ip in $(seq 2 50); do
         fi
 
 done 
-
 ```
 ## Script 2 fping Sweep Script:  
 ```
 fping -a -q -g 10.0.5.1 10.0.5.254 > sweep.txt
-
 ```
+## Script 3 nmap scan:
+```
+sudo nmap -sn 10.0.5.2-50 -oG - | awk '/Up$/{print $2}' > sweep.txt
+```
+ 
