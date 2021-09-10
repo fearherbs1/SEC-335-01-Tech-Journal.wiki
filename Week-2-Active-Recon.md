@@ -9,10 +9,31 @@ When it comes to active recon, planning your movements carefully is key, because
 
 
 # Lab 2.2:
-Windows disable power save mode:  
-![](https://i.imgur.com/HWzlvVk.png)
+## Nmap Mini Cheat Sheet:
+[SOURCE](https://www.stationx.net/nmap-cheat-sheet/)
+### Target Specification:  
+![](https://i.imgur.com/Bax1KPD.png)
+### Scan Techniques:
+![](https://i.imgur.com/ULEQ1oc.png)
+### Host Discovery:
+![](https://i.imgur.com/vJ78gUm.png)
+### Port Specification: 
+![](https://i.imgur.com/uK3GcIx.png)
+### Service and Version Detection:
+![](https://i.imgur.com/gvIQQe3.png)
+### OS Detection: 
+![](https://i.imgur.com/5LIMSJO.png)
+### Timing and Performance:
+![](https://i.imgur.com/Q9WWVxn.png)
 
-Enable remote desktop windows powershell:  
+
+
+
+
+### Windows disable power save mode:  
+![](https://i.imgur.com/HWzlVk.png)
+
+### Enable remote desktop windows powershell:  
 `Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0`  
 `Enable-NetFirewallRule -DisplayGroup "Remote Desktop"`  
 
