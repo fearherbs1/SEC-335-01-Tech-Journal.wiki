@@ -1,13 +1,15 @@
 # 9/10/2021 Reflection
 
-While the Nmap scan has the most potential to produce useable and informative data on a network, there may be many cases where it will not be available to use, this is where creating your own tools from the built in operating system tools is useful. 
+While the Nmap scan has the most potential to produce useable and informative data on a network, there may be many cases where it will not be available to use, this is where creating your own tools from the built-in operating system tools is useful. 
+
+Also it is important to think of the commands before you send them, as some are much more noisy than others.
 
 
 
 # Scripts used for Lab:
 
 ## Script 1: Basic Ping Sweep:
-```
+```bash
 #!/bin/bash 
 for ip in $(seq 2 50); do
         ADDRESS="10.0.5.$ip"
@@ -19,11 +21,11 @@ for ip in $(seq 2 50); do
 done 
 ```
 ## Script 2 fping Sweep Script:  
-```
+```bash
 fping -a -q -g 10.0.5.1 10.0.5.254 > sweep.txt
 ```
 ## Script 3 nmap scan:
-```
+```bash
 sudo nmap -sn 10.0.5.2-50 -oG - | awk '/Up$/{print $2}' > sweep.txt
 ```
  
