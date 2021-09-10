@@ -1,3 +1,9 @@
+# 9/10/2021 Reflection
+
+While the Nmap scan has the most potential to produce useable and informative data on a network, there may be many cases where it will not be available to use, this is where creating your own tools from the built in operating system tools is useful. 
+
+
+
 # Scripts used for Lab:
 
 ## Script 1: Basic Ping Sweep:
