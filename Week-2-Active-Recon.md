@@ -7,6 +7,9 @@ Nmap also uses different methods depending on if it has sudo privileges or not, 
 
 When it comes to active recon, planning your movements carefully is key, because if you are too noisy or make a mistake you can be caught. 
 
+During the lab we used a bunch of different nmap settings in order to gain information on a remote host.  
+Nmap is a very powerful tool with a bunch of settings, one thing to note though is the os detection is very out of date.   
+
 
 # Lab 2.2:
 ## Nmap Mini Cheat Sheet:
