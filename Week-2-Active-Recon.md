@@ -12,6 +12,10 @@ When it comes to active recon, planning your movements carefully is key, because
 Windows disable power save mode:  
 ![](https://i.imgur.com/HWzlvVk.png)
 
+Enable remote desktop windows powershell:  
+`Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0`  
+`Enable-NetFirewallRule -DisplayGroup "Remote Desktop"`  
+
 
 
 
