@@ -1,1 +1,2 @@
-asdf
+## 9/17/2021 Reflection
+This week we did some work with DNS. we messed around with scanning for DNS servers using our own handmade scripts on Linux and Windows, as well as a quick look into the dig command and how we can do a zone transfer on a vulnerable DNS server.
