@@ -14,7 +14,7 @@ from now on, all scripts will be located in the repo itself rather than the wiki
  *  `portscan3_nmap.sh` - Scans a given network for a given open port and saves it to `portscan.txt` (bash)  
 
 
-## Some Commands for this Week
+## Some Useful DNS Commands for this Week
 
  * Zone transfer via dig: `dig axfr @dns-server domain.name`
  * nslookup using a forced dns server: `nslookup <IP address> <dns server>`
