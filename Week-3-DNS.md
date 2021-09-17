@@ -6,6 +6,8 @@ The very helpful resource I used [REGEX CHECKER](https://regex101.com/)
 
 It is very good to know how to do these things with only the os's built-in tools because most of the time that will be all you have at your disposal.  
 
+Knowing how to pick through DNS records is very important as it can give us more information to use as an attacker hunting for vulnerable systems.  
+
 ## Scripts for this week
 from now on, all scripts will be located in the repo itself rather than the wiki, the folder for this weeks scripts can be reached by clicking:   
 [HERE](https://github.com/fearherbs1/SEC-335-01-Tech-Journal/tree/main/week3)  
