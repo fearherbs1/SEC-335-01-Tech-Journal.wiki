@@ -1,8 +1,8 @@
 ## 9/17/2021 Reflection
 This week we did some work with DNS. we messed around with scanning for DNS servers using our own handmade scripts on Linux and Windows, as well as a quick look into the dig command and how we can do a zone transfer on a vulnerable DNS server.
 
-I learned a bunch about regex, grep, and awk this week. It was deffinatly a challenge at some points to filter the output of some commands to get a nice-looking output, but it does make it much easier to read.
-The very helpful resource I used [REGEX CHECKER](https://regex101.com/)  
+I learned a bunch about regex, grep, and awk this week. It was definitely a challenge at some points to filter the output of some commands to get a nice-looking output, but it does make it much easier to read.  
+The very helpful resource I used [REGEX CHECKER](https://regex101.com/)    
 
 It is very good to know how to do these things with only the os's built-in tools because most of the time that will be all you have at your disposal.  
 
