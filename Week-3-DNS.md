@@ -13,3 +13,10 @@ from now on, all scripts will be located in the repo itself rather than the wiki
  * `dnsscanner.ps1` - scans a network for hostnames (powershell) 
  *  `portscan3_nmap.sh` - Scans a given network for a given open port and saves it to `portscan.txt` (bash)  
 
+
+## Some Commands for this Week
+
+ * Zone transfer via dig: `dig axfr @dns-server domain.name`
+ * nslookup using a forced dns server: `nslookup <IP address> <dns server>`
+ * add file to git: `git add <filename>`  
+ * powershell resolve dns name: `Resolve-DnsName -DnsOnly <IP address> -Server <dns server>`
