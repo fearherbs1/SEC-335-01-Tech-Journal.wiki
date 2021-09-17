@@ -20,3 +20,4 @@ from now on, all scripts will be located in the repo itself rather than the wiki
  * nslookup using a forced dns server: `nslookup <IP address> <dns server>`
  * add file to git: `git add <filename>`  
  * powershell resolve dns name: `Resolve-DnsName -DnsOnly <IP address> -Server <dns server>`
+ * nmap list targets with specified dns server `sudo nmap -sL <IP range in cider notation> --dns-servers <dns server>`
