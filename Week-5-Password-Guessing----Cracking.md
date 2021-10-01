@@ -30,10 +30,10 @@ The switches mean:
 `-l`: lowercase the word  
 `-s`: Swap the case of the word  
 `-e`: add ed to the end of the word  
-`-i`: add ing to end of word
-`-p`: permutate all of the words  
+`-i`: add ing to end of word  
+`-p`: permutate all of the words    
 `-u`: uppercase the word 
-`-a`: create an acronym based on the words entered. 
+`-a`: create an acronym based on the words entered.  
 
 
 
