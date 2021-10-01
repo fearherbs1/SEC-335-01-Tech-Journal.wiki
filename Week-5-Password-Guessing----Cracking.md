@@ -9,3 +9,7 @@ to use the tool in its basic form and scan the URL for words:
 
 The `-d` parameter allows cewl to crawl to other pages it finds linked on the current page, this can be controlled by increasing the number.  
 
+There is also a ton of other switches that can be used here are a few that I found useful:  
+`-u` user agent to send to the site.  
+`-c` show the count for each word found.  
+`-w` write the output to a file.  
