@@ -22,11 +22,14 @@ Note: rsmanglier gets mad if you feed it more than 5 words
 
 This is the command we ended up using:  
 `sudo rsmangler --file {input file} --output {output file} -x 12 -m 9 -l -s -e -i -p -u -a`  
-
-The switches mean:
-`-x`: max length of password
-`-m`: min length of password 
-
+  
+In the case of rsmangler all options are on by default these switches turns off the ones we did not need.  
+The switches mean:  
+`-x`: max length of password  
+`-m`: min length of password   
+`-l`: lowercase the word  
+`-s`: Swap the case of the word  
+`-e`: ad ed to the end of the word
  
 
 
