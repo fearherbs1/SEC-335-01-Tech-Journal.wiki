@@ -13,3 +13,22 @@ There is also a ton of other switches that can be used here are a few that I fou
 `-u` user agent to send to the site.  
 `-c` show the count for each word found.  
 `-w` write the output to a file.  
+
+
+## rsmanglier
+Once we get our base word list, we can use rsmanglier to create different letter / number / symbol combos of those words to get some more probable passwords.  
+
+Note: rsmanglier gets mad if you feed it more than 5 words  
+
+This is the command we ended up using:  
+`sudo rsmangler --file {input file} --output {output file} -x 12 -m 9 -l -s -e -i -p -u -a`  
+
+The switches mean:
+`-x`: max length of password
+`-m`: min length of password 
+
+ 
+
+
+
+
