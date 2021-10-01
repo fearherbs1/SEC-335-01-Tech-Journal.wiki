@@ -38,8 +38,13 @@ The switches mean:
 ## Hydra
 In this lab, I decided to use hydra to test my passwords against SSH and the web login page. 
 
+Note: the `-t` is the amount of threads used when checking passwords aginst the target  
+
 SSH target command, note the ssh at the end  
 `sudo hydra -l {target username} -P {file with passwords} {target ip} -t 4 ssh` 
  
+WEB target command:  
+`sudo hydra -l {target username} -P {file with passwords} {target ip} -t 4 http-get`
+
 
 
