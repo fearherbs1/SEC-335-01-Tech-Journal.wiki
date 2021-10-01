@@ -35,6 +35,11 @@ The switches mean:
 `-u`: uppercase the word   
 `-a`: create an acronym based on the words entered.  
 
+## Hydra
+In this lab, I decided to use hydra to test my passwords against SSH and the web login page. 
 
+SSH target command, note the ssh at the end  
+`sudo hydra -l {target username} -P {file with passwords} {target ip} -t 4 ssh
+ 
 
 
