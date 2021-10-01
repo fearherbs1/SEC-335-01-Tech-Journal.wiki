@@ -1,2 +1,11 @@
 # Reflection 10/1/2021
 In today's lab, we did a bunch of work regarding to cracking passwords for web and ssh accounts. Most of this was done by guessing words that might be in the user's password and using tools to combine & test them. After doing this lab it made me think about my current passwords. I do not think that my strong passwords are guessable, but there are a few old ones that could be. Lately, I have transitioned to using a password manager for everything, so I no longer have the same password on everything. I did in fact search RockYou and my old passwords are not in there, so that is good. I could improve it a bit by replacing some of my stronger ones with randomly generated ones and storing them inside a password manager. But over all, I think I am doing much better in regards to passwords than the average internet user. 
+
+# Notes
+## Using CEWL:
+CEWL is a nifty little tool that grabs text from websites and creates possible passwords lists from them.  
+to use the tool in its basic form and scan the URL for words:  
+`cewl {url} -d 0`  
+
+The `-d` parameter allows cewl to crawl to other pages it finds linked on the current page, this can be controlled by increasing the number.  
+
