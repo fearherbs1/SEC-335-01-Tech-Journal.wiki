@@ -38,8 +38,25 @@ Useage:
 
 If you want to use a different wordlist, modify the wordlist in the config file located at `/etc/john/john.conf`   
 
+## Usage of Hashcat:
+Hashcat is a much better and newer hash cracker that can even take advantage of much better hardware!  
 
-the use of unshadow
-cracking with john
-cracking with hashcat
+Cool trick MAX POWER!:
+use both the CPU and CUDA / OPENGL devices such as gpus to hash:  
+`--force -O -w 4 --opencl-device-types 1,2`  
+
+Simple usage:  
+`hashcat -m {hash type} -a {attack mode} -o {output file} {file with hashes} {wordlist}`  
+
+Note: using the correct hash type is critical!  
+A great table that shows what hash type you need to use:  
+https://github.com/frizb/Hashcat-Cheatsheet#cracking-linux-hashes---etcshadow-file 
+
+Attack Modes:  
+Here is a link with all of the available attack modes aswell as some more hash types:  
+https://hashcat.net/wiki/doku.php?id=hashcat  
+
+
+
+
 Make sure to understand how the algorithm within the shadow file relates with the flags you may need to pass to the program.Find a good reference that relates the code in the shadow file ($6$ or other) to the algorithm.  Link to that.
