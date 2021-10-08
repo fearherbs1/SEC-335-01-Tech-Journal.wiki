@@ -31,6 +31,14 @@ unshadow is a command line tool that formats `/etc/passwd` and `/etc/shadow` so 
 Useage:  
 `unshadow  {passwd file} {shdow file}`  
  
+## Usage of John:  
+after formating the file with unshadow, you can now use john to start cracking.  
+Useage:  
+`sudo john {unshadowed file}`  
+
+If you want to use a different wordlist, modify the wordlist in the config file located at `/etc/john/john.conf`   
+
+
 the use of unshadow
 cracking with john
 cracking with hashcat
