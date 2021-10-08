@@ -11,7 +11,7 @@ The linux shadow file is formatted as follows:
 ![](https://i.imgur.com/UFLIJG7.png)
  
 1.) The username for the account  
-2.) The Encrypted password format is usually `$id$salt$hash`
+2.) The Encrypted password format is usually `$id$salt$hash`  
 Some common ID/hash Alogritm's are:  
 `$1$` is MD5  
 `$2a$` is Blowfish  
@@ -19,6 +19,12 @@ Some common ID/hash Alogritm's are:
 `$5$` is SHA-256  
 `$6$` is SHA-512   
 
+3.) Days since jan 1 1970 that the password was changed 
+4.) Minimum days required between password chagnes
+5.) Max days that the password is valid
+6.) The number of days before the user is warned to change their password before it expires.
+7.) number of days after the password expires that the account is disabled
+8.) days since Jan 1 1970 that show an exact date where the login may no longer be used. 
 
 How to grab password hashes, Can you extend the example to grab only those shadow accounts that have a hash?  Some lines don't even have a hash.
 The format of the shadow file, with emphasis on username, algorithm, salt and hash.  
