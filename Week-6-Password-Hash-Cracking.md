@@ -26,8 +26,11 @@ Some common ID/hash Alogritm's are:
 7.) number of days after the password expires that the account is disabled
 8.) days since Jan 1 1970 that show an exact date where the login may no longer be used. 
 
-How to grab password hashes, Can you extend the example to grab only those shadow accounts that have a hash?  Some lines don't even have a hash.
-The format of the shadow file, with emphasis on username, algorithm, salt and hash.  
+## Unshadow:
+unshadow is a command line tool that formats `/etc/passwd` and `/etc/shadow` so the password craker john can be used against it.  
+Useage:  
+`unshadow  {passwd file} {shdow file}`  
+ 
 the use of unshadow
 cracking with john
 cracking with hashcat
