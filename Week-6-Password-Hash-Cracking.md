@@ -53,10 +53,7 @@ A great table that shows what hash type you need to use:
 https://github.com/frizb/Hashcat-Cheatsheet#cracking-linux-hashes---etcshadow-file 
 
 Attack Modes:  
-Here is a link with all of the available attack modes aswell as some more hash types:  
+Here is a link with all of the available attack modes as well as some more hash types:  
 https://hashcat.net/wiki/doku.php?id=hashcat  
 
 
-
-
-Make sure to understand how the algorithm within the shadow file relates with the flags you may need to pass to the program.Find a good reference that relates the code in the shadow file ($6$ or other) to the algorithm.  Link to that.
