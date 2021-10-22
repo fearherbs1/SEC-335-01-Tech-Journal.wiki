@@ -3,6 +3,8 @@
 In this lab we were set out to attack a new box with some new surprises. In the end, FTP was configured horribly, so bad that any user could write to the uploads folder on the system. This allowed me to upload a simple PHP reverse shell in order to interact with the compromised system. From there the MySQL root password was stored in plaintext and turns out that the password was the same one to log onto the main user account. From there we could read the MYSQL database for mediawiki. This gave us a hash for an admin account. We cracked it using hashcat and then were able to gain root on the box!
 This was quite a fun lab and I look forward to labs like this one in the future.
 
+It is crucial that sysadmins do not make these silly mistakes, as simple misconfiguration like this can be detrimental to security.
+
 
 # Notes:
 ## Metasploit FTP module
