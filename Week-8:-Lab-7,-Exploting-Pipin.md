@@ -61,7 +61,12 @@ in order to take advantage of the nice hardware I had, I decided to use hashcat 
 To get it to work, I had to do the following:  
 1.) download the windows hashcat binaries from here: https://hashcat.net/hashcat/   
 2.) I had a nvidia GPU, so to take full advantage of CUDA I installed the CUDA SDK toolkit from here:  https://developer.nvidia.com/cuda-toolkit   
+3.) Open a powershell within the hashcat directory.  
 
+Then I was able to create a text file with the hash and start cracking!.
+
+The hash has to be in a specific format as seen below:   
+`sha512:30000:RjELMZH8kG0rs+qSJkmMnQ==:7vGhAdzcOMmRPW/MEoMlF+SJ68zJy+FQ5SFpmuGGJt1erhLunw9/ecHTAxXue+7xlnW7nHyB9AbBkLWNA1c6cw==`   
 
 
 
