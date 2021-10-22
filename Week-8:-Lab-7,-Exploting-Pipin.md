@@ -21,7 +21,7 @@ This allowed me to confirm that I could log into FTP.
 
 ## FTP 
 I have not used the Linux FTP command line much so here are some simple commands I found:
-Basic usage:  
+### Basic usage:  
 `ftp {ip address}`  
 
 Once logged in:
