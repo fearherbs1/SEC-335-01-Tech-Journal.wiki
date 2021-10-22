@@ -24,7 +24,7 @@ I have not used the Linux FTP command line much so here are some simple commands
 ### Basic usage:  
 `ftp {ip address}`  
 
-Once logged in:
+### Once logged in:
 Upload file: (note: file has to be in the same dir in your PC where you ran the FTP command from)  
 `put {filename}`    
 Grab file: (note: this file will download to the dir where you ran the FTP command)  
