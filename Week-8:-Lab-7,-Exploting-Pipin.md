@@ -16,3 +16,24 @@ Set the IP of the target:
 `set RHOST 10.0.5.25`  
 Then run:  
 `exploit`  
+
+This allowed me to confirm that I could log into FTP.
+
+## FTP 
+I have not used the Linux FTP command line much so here are some simple commands I found:
+Basic usage:  
+`ftp {ip address}`  
+
+Once logged in:
+Upload file: (note: file has to be in the same dir in your PC where you ran the FTP command from)  
+`put {filename}`  
+
+Grab file: (note: this file will download to the dir where you ran the FTP command)  
+
+
+
+
+
+
+
+
