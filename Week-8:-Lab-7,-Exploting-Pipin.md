@@ -50,6 +50,11 @@ This allowed me to find the plaintext MySQL creds:
 `find / -xdev -type f -print0 | xargs -0 grep -H "password"`  
 
 
+## Mysql command
+we needed to execute a basic MySQL command to access the database and get the hash.  
+The command below shows us all results of the MediaWiki users table:  
+`mysql -u {user} --password={password} -e "SELECT * FROM mediawiki_db.user"`  
+
 
 
 
