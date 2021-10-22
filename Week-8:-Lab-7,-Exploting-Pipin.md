@@ -26,15 +26,15 @@ Basic usage:
 
 Once logged in:
 Upload file: (note: file has to be in the same dir in your PC where you ran the FTP command from)  
-`put {filename}`  
+`put {filename}`    
 Grab file: (note: this file will download to the dir where you ran the FTP command)  
-`get {filename}` 
+`get {filename}`   
 List directory contents:  
 `dir`  
 Help command:  
 `help`  
 delete remote file:  
-`delete {filename}`
+`delete {filename}`  
 terminate session:  
 `exit`    
 
