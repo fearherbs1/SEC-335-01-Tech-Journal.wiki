@@ -40,7 +40,7 @@ terminate session:
 
 ## Webshell:
 Once we knew that we could upload files and access them via mediwiki's uploads folder, I grabbed a simple PHP web shell off of github and ran it.  
-That web shell is linked here in case I ever need it again: 
+That web shell is linked here in case I ever need it again:   
 https://github.com/WhiteWinterWolf/wwwolf-php-webshell  
 
 
