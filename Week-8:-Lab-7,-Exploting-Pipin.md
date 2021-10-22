@@ -57,10 +57,10 @@ The command below shows us all results of the MediaWiki users table:
 
 
 ## hashcat on windows:
-in order to take advantage of the nice hardware I had, I decided to use hashcat on windows. 
-To get it to work, I had to do the following:
-1.) download the windows hashcat binaries from here: https://hashcat.net/hashcat/ 
-2.) I had a nvidia GPU, so to take full advantage of CUDA I installed the CUDA SDK toolkit from here:  https://developer.nvidia.com/cuda-toolkit 
+in order to take advantage of the nice hardware I had, I decided to use hashcat on windows.   
+To get it to work, I had to do the following:  
+1.) download the windows hashcat binaries from here: https://hashcat.net/hashcat/   
+2.) I had a nvidia GPU, so to take full advantage of CUDA I installed the CUDA SDK toolkit from here:  https://developer.nvidia.com/cuda-toolkit   
 
 
 
