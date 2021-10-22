@@ -56,7 +56,7 @@ The command below shows us all results of the MediaWiki users table:
 `mysql -u {user} --password={password} -e "SELECT * FROM mediawiki_db.user"`  
 
 
-## hashcat on windows:
+## Using Hashcat on windows:
 in order to take advantage of the nice hardware I had, I decided to use hashcat on windows.   
 To get it to work, I had to do the following:  
 1.) download the windows hashcat binaries from here: https://hashcat.net/hashcat/   
@@ -66,7 +66,11 @@ To get it to work, I had to do the following:
 Then I was able to create a text file with the hash and start cracking!.
 
 The hash has to be in a specific format as seen below: (not actual hash from lab)    
-`sha512:30000:RjELMZH8kG0rs+qSJkmMnQ==:7vGhAdzcOMmRPW/MEoMlF+SJ68zJy+FQ5SFpmuGGJ12fasenw9/ecHTAxXue+7xlnW7nHyB9AbBkLWNA1c6cw==`   
+`sha512:30000:RjELMZH8kG0rs+qSJkmMnQ==:7vGhAdzcOMmRPW/MEoMlF+SJ68zJy+FQ5SFpmuGGJ12fasenw9/ecHTAxXue+7xlnW7nHyB9AbBkLWNA1c6cw==`     
+
+Hashcat Command I used for this case (sha512):  
+
+`./hashcat.exe -m12100 lab7hash.txt -w4 -a0 rockyou.txt`  
 
 
 
