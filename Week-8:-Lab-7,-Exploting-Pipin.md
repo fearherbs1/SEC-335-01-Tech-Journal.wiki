@@ -19,7 +19,7 @@ Then run:
 
 This allowed me to confirm that I could log into FTP.
 
-## FTP 
+## FTP: 
 I have not used the Linux FTP command line much so here are some simple commands I found:
 ### Basic usage:  
 `ftp {ip address}`  
@@ -44,6 +44,10 @@ That web shell is linked here in case I ever need it again:
 https://github.com/WhiteWinterWolf/wwwolf-php-webshell  
 
 
+## Searching entire system for string:  
+In order to try and search for system information I used the following command through the webshell to search the entire system for the string "password"  
+This allowed me to find the plaintext MySQL creds:   
+`find / -xdev -type f -print0 | xargs -0 grep -H "password"`  
 
 
 
