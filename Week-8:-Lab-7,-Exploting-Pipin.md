@@ -68,6 +68,9 @@ Then I was able to create a text file with the hash and start cracking!.
 The hash has to be in a specific format as seen below: (not actual hash from lab)    
 `sha512:30000:RjELMZH8kG0rs+qSJkmMnQ==:7vGhAdzcOMmRPW/MEoMlF+SJ68zJy+FQ5SFpmuGGJ12fasenw9/ecHTAxXue+7xlnW7nHyB9AbBkLWNA1c6cw==`     
 
+[(Useful link in regards to this)](https://forum.hashkiller.io/index.php?threads/25-reward-need-help-in-formatting-modifying-mediawiki-pbkdf2-sha512-hashes.32787/)  
+
+
 Hashcat Command I used for this case (sha512):  
 
 `./hashcat.exe -m12100 lab7hash.txt -w4 -a0 rockyou.txt`  
