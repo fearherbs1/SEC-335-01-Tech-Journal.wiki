@@ -65,8 +65,8 @@ To get it to work, I had to do the following:
 
 Then I was able to create a text file with the hash and start cracking!.
 
-The hash has to be in a specific format as seen below:   
-`sha512:30000:RjELMZH8kG0rs+qSJkmMnQ==:7vGhAdzcOMmRPW/MEoMlF+SJ68zJy+FQ5SFpmuGGJt1erhLunw9/ecHTAxXue+7xlnW7nHyB9AbBkLWNA1c6cw==`   
+The hash has to be in a specific format as seen below: (not actual hash from lab)    
+`sha512:30000:RjELMZH8kG0rs+qSJkmMnQ==:7vGhAdzcOMmRPW/MEoMlF+SJ68zJy+FQ5SFpmuGGJ12fasenw9/ecHTAxXue+7xlnW7nHyB9AbBkLWNA1c6cw==`   
 
 
 
