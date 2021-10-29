@@ -12,3 +12,13 @@ To generate a Webshell:
 Then once we drop the shell on a host, we can connect to it using the following:  
 `weevely  {URL Path to webshell} {password}`    
 
+
+# Lab 8.2 Notes, Windows and Linux reverse shells.
+
+Launch a Netcat listener on kali on a port:  
+`nc -nlv -p {port#}`  
+
+
+
+
+
