@@ -45,7 +45,12 @@ If you were successful you will obtain a meterperter shell on the box!
 
 A merterperter shell is not your normal reverse shell, as it can fully interact with the MSF console. Here are a few things to keep in mind:
 
-Help Menu: `Meterpreter > ?`
+Help Menu: `?`  
+Shutdown session: `exit`  
+Send session to the background: `background`  
+List all sessions: `sessions -l`  
+enter a background session: `session -i {session #}`  
+spawn a shell on the system: `shell`  
 
 
 
