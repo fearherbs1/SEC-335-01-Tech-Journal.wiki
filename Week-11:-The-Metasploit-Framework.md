@@ -51,6 +51,7 @@ Send session to the background: `background`
 List all sessions: `sessions -l`  
 enter a background session: `session -i {session #}`  
 spawn a shell on the system: `shell`  
+upgrade shell to merterperter shell: `session -u {session #}`  
 
 
 
