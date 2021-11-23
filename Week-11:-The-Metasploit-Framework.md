@@ -34,5 +34,12 @@ To set these options use the following syntax:
 So in this case one example would be:  
 `set RHOSTS 192.168.1.100` 
 
-  
+Once all desired options are set, execute the exploit by running:
+`exploit`  
+
+Note: Metasploit has other auxiliary modules such as scanners these are started by the same "exploit" command
+
+
+
+
 
