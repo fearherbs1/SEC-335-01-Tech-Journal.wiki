@@ -15,5 +15,16 @@ Here is an example search, note the exploit ratings and date of release, these c
 ![](https://i.imgur.com/zeAnj1W.png)
 
 
+If we find an exploit we want to use we type `use` and then the number on the left after a search or the full name.  
+for example:  
+`use 6`  
+
+This will put us in the exploit menu:  
+by default a merterperter shell will be selected as the payload:
+![](https://i.imgur.com/oMB7pMA.png)   
+
+
+
+
   
 
