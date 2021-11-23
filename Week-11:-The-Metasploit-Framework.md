@@ -23,8 +23,16 @@ This will put us in the exploit menu:
 by default a merterperter shell will be selected as the payload:
 ![](https://i.imgur.com/oMB7pMA.png)   
 
+Every exploit has options that need to be set. To see these type:  
+`show options`  
 
+![](https://i.imgur.com/sRE5qcI.png)
 
+To set these options use the following syntax:  
+`set {option name} {value}`  
+
+So in this case one example would be:  
+`set RHOSTS 192.168.1.100` 
 
   
 
